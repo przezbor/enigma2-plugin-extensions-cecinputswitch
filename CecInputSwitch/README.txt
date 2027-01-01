@@ -315,3 +315,8 @@ Installation / Aktivierung / Entfernen
   optional /etc/enigma2/cecinputswitch.conf und das Log loeschen.
 - Update-Sicherheit: alle Dateien liegen im eigenen Plugin-Verzeichnis bzw.
   in /etc/enigma2; es werden keine Dateien des Enigma2-Systems gepatcht.
+
+Lizenz
+------
+GPL-2.0-or-later (GNU General Public License, Version 2 oder spaeter).
+Siehe LICENSE im Projektverzeichnis.

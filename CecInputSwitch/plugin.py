@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: GPL-2.0-or-later
 """CecInputSwitch - normal standby when CEC routing leaves our input.
 
 Listens for HDMI-CEC Routing Change (0x80) messages. When the routing leaves

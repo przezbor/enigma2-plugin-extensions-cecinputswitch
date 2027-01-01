@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: GPL-2.0-or-later
 """Offline tests for CecInputSwitch/plugin.py with Enigma2 stubs (unittest)."""
 
 import importlib.util

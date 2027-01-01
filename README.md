@@ -92,4 +92,4 @@ py -3 -B -m unittest discover -s . -p "test_plugin.py"
 
 ## License
 
-No license has been specified yet.
+GPL-2.0-or-later. See [LICENSE](LICENSE).

@@ -1,0 +1,62 @@
+name: Bug report
+description: Report unexpected standby/wake behaviour, a crash or a configuration problem
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue. Please include enough detail so the CEC behaviour can be reproduced. Relevant lines from `/home/root/logs/cecinputswitch.log` are especially helpful.
+  - type: input
+    id: receiver
+    attributes:
+      label: Receiver and Enigma2 image/version
+      placeholder: "e.g. GigaBlue X2, openATV 7.5"
+    validations:
+      required: true
+  - type: input
+    id: switch
+    attributes:
+      label: CEC switch / soundbar / AVR model
+      placeholder: "e.g. JBL Bar 5.1"
+    validations:
+      required: true
+  - type: input
+    id: physical-addresses
+    attributes:
+      label: HDMI topology and physical addresses
+      placeholder: "e.g. TV HDMI 1 -> JBL Bar -> receiver (own PA 1.1.0.0, switch PA 1.0.0.0)"
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: Configuration
+      description: Relevant settings from `/etc/enigma2/cecinputswitch.conf`
+      render: ini
+      placeholder: |
+        wake_on_return=true
+        switch_la=5
+        switch_pa=auto
+        switch_stale_routing=true
+        setsam_fallback=true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log lines
+      description: Lines around the event from `/home/root/logs/cecinputswitch.log`
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: behaviour
+    attributes:
+      label: What happened, and what did you expect?
+      placeholder: Describe the steps and the expected behaviour.
+    validations:
+      required: true
+  - type: input
+    id: plugin-version
+    attributes:
+      label: CecInputSwitch version
+      placeholder: "e.g. v0.1.0 or commit hash"

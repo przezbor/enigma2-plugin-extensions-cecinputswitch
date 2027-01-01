@@ -10,7 +10,8 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # Pin 24.04: Python 3.9 is not available for the 26.04 runner image.
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
